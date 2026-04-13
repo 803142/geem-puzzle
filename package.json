@@ -46,13 +46,13 @@
     "img-loader": "^3.0.1",
     "lint-staged": "^8.2.0",
     "mini-css-extract-plugin": "^1.2.1",
-    "node-sass": "^4.12.0",
+    "node-sass": "^9.0.0",
     "prettier": "^1.17.1",
     "sass-loader": "^8.0.0",
     "scss": "^0.2.4",
     "style-loader": "^0.23.1",
     "webpack": "^4.32.2",
     "webpack-cli": "^3.3.2",
-    "webpack-dev-server": "^3.5.0"
+    "webpack-dev-server": "^5.2.1"
   }
 }
